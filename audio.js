@@ -65,6 +65,6 @@ skipForwardBtn.addEventListener('click', () => {
     audio.currentTime += 10;
 });
 
-skipBackwardBtn.addEventListener('click', () => {
+skipBackBtn.addEventListener('click', () => {
     audio.currentTime -= 10;
 });
