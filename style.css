@@ -1,0 +1,50 @@
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.player{
+    background: #bda5b6;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+.progress-row{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.controls{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+button{
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.bottom{
+    margin-top: 10px;
+}
+
+input[type="range"]{
+    width: 100%;
+}
