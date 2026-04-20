@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rehana's Audio Player</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="player">
+    <h2>Rehana's Audio Player</h2>
+
+    <div class="art-wrap">
+      <div class="track-info">
+        <div class="track-name" id="trackName">Sia-Rainbow</div>
+        <h7>press play to start</h7>
+      </div>
+    </div>
+
+    <!-- progress bar -->
+    <div class="progress-row">
+        <span class="time" id="curTime">0.00</span>
+        <input type="range" id="progress" min="0" max="100" value="0" step="0.1">
+        <span class="time" id="totalTime">0.00</span>
+    </div>
+
+    <!-- controls -->
+    <div class="controls">
+        <button class="btn" id="skipBackBtn">
+            <i class="fas fa-backward"></i> 10s
+        </button>
+        <button class="btn" id="playBtn">
+            <i class="fas fa-play"></i>
+            Play/ Pause
+        </button>
+        <button class="btn" id="skipForwardBtn">
+            <i class="fas fa-forward"></i> 10s
+        </button>
+    </div>
+
+    <div class="bottom">
+        <button id="muteBtn">Mute</button>
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        <span id="volVal">100%</span>
+    </div>
+
+</div>
+
+  <script src="audio.js"></script>
+
+</body>
+</html>
